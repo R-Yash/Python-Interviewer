@@ -5,6 +5,8 @@ build/
 dist/
 wheels/
 *.egg-info
+.kiro
+.env
 
 # Virtual environments
 .venv
